@@ -25,7 +25,7 @@ public class Calculator{
                 break;
             
             default:
-                System.out.println("Invalid Operation")
+                System.out.println("Invalid Operation");
         }
     }
 }
