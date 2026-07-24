@@ -5,22 +5,22 @@ public class Calculator{
         Scanner sc = new Scanner(System.in);
         float a = sc.nextInt();
         float b = sc.nextInt();
-        char ch = sc.nextChar();
+        char ch = sc.next().charAt(0);
 
         switch(ch){
-            case "+":
+            case '+':
                 System.out.println("Addition is " + (a + b));
                 break;
             
-            case "-":
+            case '-':
                 System.out.println("Subtraction is " + (a - b));
                 break;
             
-            case "*":
+            case '*':
                 System.out.println("Multiplication is " + (a * b));
                 break;
             
-            case "/":
+            case '/':
                 System.out.println("Division is " + (a / b));
                 break;
             
